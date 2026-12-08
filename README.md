@@ -7,7 +7,7 @@ A website for people to look for movie recommendations. It has my personal ratin
 ## Dependencies
 * Windows 10
 
-### Website Link:
+### Website Link: https://netsu-codes.github.io/Movie-Rating-Website/
 
 # Screen-Shots:
 
